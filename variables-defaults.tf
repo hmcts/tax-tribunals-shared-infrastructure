@@ -126,3 +126,9 @@ variable "postgres_use_pitr" {
   type        = bool
   default     = false
 }
+
+variable "service_criticality" {
+  description = "Production service criticality rating from 1 to 5."
+  type        = number
+  default     = 1
+}

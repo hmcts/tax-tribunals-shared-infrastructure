@@ -1,7 +1,8 @@
-sku_name           = "Premium"
-family             = "P"
-capacity           = "1"
-rdb_backup_enabled = true
+sku_name            = "Premium"
+family              = "P"
+capacity            = "1"
+rdb_backup_enabled  = true
+service_criticality = 4
 
 #postgres_pitr = {
 #  env          = "prod"

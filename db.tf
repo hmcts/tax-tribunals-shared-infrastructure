@@ -25,6 +25,7 @@ module "tt-database" {
   admin_user_object_id = var.jenkins_AAD_objectId
   common_tags          = var.common_tags
 
-  location         = var.location
-  pgsql_storage_mb = var.db_storage_mb
+  location            = var.location
+  pgsql_storage_mb    = var.db_storage_mb
+  service_criticality = var.env == "prod" ? var.service_criticality : 1
 }
